@@ -1,0 +1,29 @@
+{
+  "name": "タビノキセキ",
+  "short_name": "タビノキセキ",
+  "lang": "ja",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#073543",
+  "theme_color": "#073543",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "description": "選んだ写真の撮影順や、GPSで記録した散歩の道のりを、端末の中でたどります。"
+}
